@@ -102,4 +102,17 @@ const NOTES = {
   'hub-officer-6': { kind: 'officer', badge: 'PC 0574', text: GREETINGS[8] },
   'hub-officer-7': { kind: 'officer', badge: 'PC 1197', text: GREETINGS[5] },
   'hub-officer-8': { kind: 'officer', badge: 'PC 0436', text: GREETINGS[10] },
+  // ---- Conservatory ----
+  'conservatory-officer-1': { kind: 'officer', badge: 'PC 0367', text: 'Collecting evidences...' },
+  'conservatory-officer-2': { kind: 'officer', badge: 'PC 1145', text: 'Forensic said fingerprints on shovel belong to Salim, Nora and Musa.' },
+  // ---- Upstairs landing ----
+  'upstairs-officer-1': { kind: 'officer', badge: 'PC 0592', text: 'Collecting evidences...' },
+  'upstairs-officer-2': { kind: 'officer', badge: 'PC 0820', text: 'Hello detective!' },
+  'upstairs-officer-3': { kind: 'officer', badge: 'PC 1236', text: 'Forensic said victim lost a lot of blood..' },
+  'upstairs-officer-4': { kind: 'officer', badge: 'PC 0471', text: 'Forensic said fingerprints on juice glass belongs to Dania, Daud and Musa.' },
+  'upstairs-officer-5': { kind: 'officer', badge: 'PC 0958', text: 'Salim said he shot a wild boar last week that tried to came into the garden.' },
+  'upstairs-officer-6': { kind: 'officer', badge: 'PC 0614', text: 'All household staffs room are here. We are looking for evidences..' },
+  // ---- Master bedroom ----
+  'master-officer-1': { kind: 'officer', badge: 'PC 1082', text: 'Nora said Dania likes to cook for Musa.' },
+  'master-officer-2': { kind: 'officer', badge: 'PC 0245', text: 'Collecting evidences...' },
 };

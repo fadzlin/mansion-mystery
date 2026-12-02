@@ -81,6 +81,7 @@ const NOTES = {
   // ---- Parlor ----
   'parlor-officer-1': { kind: 'officer', badge: 'PC 0221', text: 'We must not contaminate this crime scene!' },
   'parlor-officer-2': { kind: 'officer', badge: 'PC 0583', text: 'There is an empty glass here. And some spilled liquid on the floor...' },
+  'parlor-officer-3': { kind: 'officer', badge: 'PC 0739', text: 'Forensic said time of death is between 11.20am to 11.30am.' },
   // ---- Hall ----
   'hall-officer-1': { kind: 'officer', badge: 'PC 0349', text: 'Forensic said the stain on the shovel is animal blood.' },
   'hall-officer-2': { kind: 'officer', badge: 'PC 1022', text: 'Collecting evidence..' },
